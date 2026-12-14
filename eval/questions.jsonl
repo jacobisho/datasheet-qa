@@ -1,0 +1,9 @@
+// Test set: write 30-50 questions while reading the real datasheets. One JSON object per line.
+// Lines starting with // and entries with "todo": true are skipped. Remove "todo" once filled in.
+// Aim for a mix: ~60% numeric specs, ~20% text (pins, modes, protocols), ~20% unanswerable (traps).
+// "doc" = PDF filename without .pdf; "page" = 1-based PDF page (as the viewer shows, not the printed number).
+{"id": "esp32-01", "todo": true, "question": "What is the recommended operating supply voltage range of the ESP32?", "doc": "esp32_datasheet", "page": 0, "answer": ["3.0", "3.6"], "type": "text"}
+{"id": "esp32-02", "todo": true, "question": "How many ADC channels does the ESP32 have?", "doc": "esp32_datasheet", "page": 0, "answer": 0, "type": "numeric"}
+{"id": "lm2596-01", "todo": true, "question": "What is the LM2596 switching frequency?", "doc": "lm2596", "page": 0, "answer": 0, "type": "numeric"}
+{"id": "lm2596-02", "todo": true, "question": "What is the maximum input voltage of the LM2596?", "doc": "lm2596", "page": 0, "answer": 0, "type": "numeric"}
+{"id": "trap-01", "todo": true, "question": "What is the LM2596's Bluetooth range?", "doc": "lm2596", "page": 0, "answer": null, "type": "unanswerable"}

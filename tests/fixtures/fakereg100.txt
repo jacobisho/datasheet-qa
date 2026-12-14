@@ -1,0 +1,7 @@
+FAKEREG100 Low Dropout Regulator
+This is a made-up part used only for unit tests.
+Features: 500 mA output, low noise.Absolute Maximum Ratings
+Input voltage VIN: -0.3 V to 16 V
+Junction temperature: 150 CElectrical Characteristics
+Dropout voltage at 500 mA: typ 280 mV, max 400 mV
+Quiescent current IQ: typ 45 uA

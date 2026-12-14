@@ -1,0 +1,5 @@
+index/
+results/last_answers.jsonl
+__pycache__/
+.venv/
+datasheets/*.pdf

@@ -1,0 +1,6 @@
+FAKEMCU8 Microcontroller
+Made-up 8-bit MCU for unit tests.Peripherals
+The I2C interface supports clock speeds up to 400 kHz.
+UART baud rates up to 2 Mbps.Power
+Supply voltage VDD: 1.8 V to 5.5 V
+Sleep current: 0.1 uA
